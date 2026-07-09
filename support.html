@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recipe Lab Support</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f8f6f1;
+        --text: #1f2421;
+        --muted: #5f665f;
+        --accent: #2d6a4f;
+        --line: #d7d1c3;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.55;
+      }
+
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 46px 22px 64px;
+      }
+
+      a {
+        color: var(--accent);
+        font-weight: 650;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: 2rem;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin-top: 34px;
+        font-size: 1.15rem;
+        letter-spacing: 0;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        font-size: 1rem;
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      header {
+        border-bottom: 1px solid var(--line);
+        margin-bottom: 28px;
+        padding-bottom: 18px;
+      }
+
+      nav {
+        margin-bottom: 26px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav><a href="index.html">Recipe Lab</a></nav>
+      <header>
+        <h1>Recipe Lab Support</h1>
+        <p>Recipe Lab is currently in public testing.</p>
+      </header>
+
+      <h2>Contact</h2>
+      <p>Support email: <a href="mailto:supportrecipelab@gmail.com">supportrecipelab@gmail.com</a></p>
+
+      <h2>What To Include In A Bug Report</h2>
+      <ul>
+        <li>Device model</li>
+        <li>iOS or Android version</li>
+        <li>Recipe Lab app version and build number</li>
+        <li>What you were trying to do</li>
+        <li>What happened instead</li>
+        <li>Screenshots or screen recordings, if useful</li>
+        <li>Whether the issue happens again after restarting the app</li>
+      </ul>
+      <p>Avoid sending private recipe content unless it is needed to reproduce the issue.</p>
+
+      <h2>Known Public Test Limits</h2>
+      <ul>
+        <li>Recipes are stored on the current device first.</li>
+        <li>Account sync is optional and requires signing in with an email magic link.</li>
+        <li>URL import depends on the target recipe website exposing usable recipe data.</li>
+        <li>Deleting the app removes local cookbook data from that device. Synced data may remain in the signed-in account.</li>
+      </ul>
+    </main>
+  </body>
+</html>
